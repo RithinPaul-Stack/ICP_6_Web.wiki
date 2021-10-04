@@ -1,6 +1,6 @@
 Welcome to the ICP_6_Web wiki!
 
-In this  ICP, we demostrate about mashup application which uses api's for user recipe formation and venue recomendations.
+In this  ICP, we demostrate about mashup application which uses api's for user recipe formation and venue recommendations.
 
 We use foursquare API for venue search, so we sign up for the api and get the Client Id and secret.
 
