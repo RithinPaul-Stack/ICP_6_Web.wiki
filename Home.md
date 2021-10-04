@@ -23,7 +23,7 @@ Here we used three kinds of interfaces Venue Search Response, Recipe Search Resp
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(323).png?raw=true)
 
 
-Here, getVenue is the fucntion where the venue recommendation is taking place based on user input, here api calls are also being made using the above retrieved client id and secret with the corresponding end points provided
+Here, getVenue is the function where the venue recommendation is taking place based on user input, here api calls are also being made using the above retrieved client id and secret with the corresponding end points provided
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(324).png?raw=true)
 
@@ -49,6 +49,6 @@ The result is being shown here, with the recipe preparation tips and respective 
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(331).png?raw=true)
 
-Source Code: 
+Source Code: https://github.com/UMKC-APL-WebMobileProgramming/ICP6-RithinPaul-Stack/tree/main
 
 Video Explanation: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=57324505-6a02-4b19-b56e-adb7008a943b
