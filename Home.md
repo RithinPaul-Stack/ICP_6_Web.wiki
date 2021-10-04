@@ -23,18 +23,25 @@ Here we used three kinds of interfaces Venue Search Response, Recipe Search Resp
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(323).png?raw=true)
 
 
-Here, getVenue is the fucntion where the venue recommendation is taking place based on user input
+Here, getVenue is the fucntion where the venue recommendation is taking place based on user input, here api calls are also being made using the above retrieved client id and secret with the corresponding end points provided
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(324).png?raw=true)
 
+This is the landing page
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(325).png?raw=true)
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(326).png?raw=true)
 
+This is the Search Recipe module page
+
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(327).png?raw=true)
 
+Here we give the user input as Burger as the recipe and Dallas as the venue.
+
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(328).png?raw=true)
+
+The result is being shown here, with the recipe preparation tips and respective venues where the item can be found.
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(329).png?raw=true)
 
