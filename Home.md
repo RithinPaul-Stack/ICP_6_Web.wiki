@@ -6,15 +6,27 @@ We use foursquare API for venue search, so we sign up for the api and get the Cl
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(319).png?raw=true)
 
+In this step, we sign up for the edamam api and get the client id and client secret
+
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(320).png?raw=true)
 
+In this step, search-recipe.component.ts file where the core logic and functionality is implemented is being demonstrated.
+
+HttpClient module is imporetd here to make a REST API call via GET request.
+
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(321).png?raw=true)
+
+Here we used three kinds of interfaces Venue Search Response, Recipe Search Response and Venue to modularize the functionality 
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(322).png?raw=true)
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(323).png?raw=true)
 
+
+Here, getVenue is the fucntion where the venue recommendation is taking place based on user input
+
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(324).png?raw=true)
+
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(325).png?raw=true)
 
