@@ -48,3 +48,7 @@ The result is being shown here, with the recipe preparation tips and respective 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(330).png?raw=true)
 
 ![](https://github.com/RithinPaul-Stack/ICP_6_Web/blob/main/Documentation/Screenshot%20(331).png?raw=true)
+
+Source Code: 
+
+Video Explanation: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=57324505-6a02-4b19-b56e-adb7008a943b
